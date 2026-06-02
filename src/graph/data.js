@@ -3,8 +3,13 @@ export const elements = [
   { data: { id: 'gayomart', label: 'گیومرت', generation: 1, note: 'اولین پادشاه' } },
 
 
+
+  { data: { id: 'khazarvan', label: 'خزوران دیو', generation: 2 } },
+
   { data: { id: 'siamak', label: 'سیامک', generation: 2, note: 'پسر گیومرت که توسط دیوها کشته شد' } },
   { data: { source: 'gayomart', target: 'siamak' } },
+  { data: { source: 'khazarvan', target: 'siamak', relation: 'killing' } },
+
 
   { data: { id: 'huoshang', label: 'هوشنگ', generation: 3, note: 'پادشاه دوم' } },
   { data: { source: 'siamak', target: 'huoshang' } },
@@ -67,6 +72,6 @@ export const elements = [
   { data: { source: 'marriage3', target: 'salm' } },
   { data: { source: 'marriage3', target: 'tur' } },
 
-    { data: { source: 'tur', target: 'iraj', relation: 'killing'} },
+  { data: { source: 'tur', target: 'iraj', relation: 'killing' } },
 
 ];
